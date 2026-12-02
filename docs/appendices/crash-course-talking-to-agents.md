@@ -51,7 +51,7 @@ Click any circle or arrow below to see exactly how Claude Desktop, GitHub, VS Co
 
 #### Diagram: Claude Code Setup
 
-<iframe src="../../sims/claude-code-setup/main.html" height="642px" width="100%" scrolling="no" style="border: none;"></iframe>
+<iframe src="../sims/claude-code-setup/main.html" height="642px" width="100%" scrolling="no" style="border: none;"></iframe>
 
 [Open the Claude Code Setup Diagram Fullscreen](../sims/claude-code-setup/main.html){ .md-button }
 

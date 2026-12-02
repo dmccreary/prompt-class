@@ -34,7 +34,7 @@ PowerShell is a genuinely powerful, modern shell — arguably more consistent an
 
 Hover over any highlighted cell below for a concrete command example.
 
-<iframe src="../../sims/powershell-vs-wsl-comparison/main.html" height="692px" width="100%" scrolling="no" style="border: none;"></iframe>
+<iframe src="../sims/powershell-vs-wsl-comparison/main.html" height="692px" width="100%" scrolling="no" style="border: none;"></iframe>
 
 [Open the PowerShell vs. WSL Comparison Infographic Fullscreen](../sims/powershell-vs-wsl-comparison/main.html){ .md-button }
 

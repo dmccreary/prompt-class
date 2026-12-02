@@ -49,7 +49,7 @@ The course is divided into several modules, each focusing on different aspects o
 Dan McCreary is the instructor for this course. He has extensive experience in AI and data management.
 
 ### Contact Information
-For more information, please refer to the [Contact](./contact.md) page.
+For more information, please refer to the [Contact](../contact.md) page.
 
 ### License
 This course material is licensed under the Creative Commens

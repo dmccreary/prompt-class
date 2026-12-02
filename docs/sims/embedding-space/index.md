@@ -1,9 +1,9 @@
 ---
 title: "Embedding Space Explorer"
 description: "A two-dimensional map of text embeddings where semantically similar phrases cluster together, with a search box that plots your own query and draws dashed lines to its three nearest neighbors."
-image: /sims/embedding-space/embedding-space.png
-og:image: /sims/embedding-space/embedding-space.png
-twitter:image: /sims/embedding-space/embedding-space.png
+image: sims/embedding-space/embedding-space.png
+og:image: sims/embedding-space/embedding-space.png
+twitter:image: sims/embedding-space/embedding-space.png
 social:
    cards: false
 hide:

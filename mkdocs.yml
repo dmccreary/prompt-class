@@ -2,7 +2,7 @@ site_name: Agent Orchestration
 site_description: 'Learn to design, direct, and orchestrate teams of AI agents — from prompt engineering fundamentals to managing dozens of concurrent agents across desktop AI environments. All content licensed Creative Commons ShareAlike Attribution Noncommercial'
 site_author: 'Dan McCreary'
 repo_name: 'GitHub Repo'
-site_url: 'https://dmccreary.github.io/prompt-class'
+site_url: 'https://dmccreary.github.io/prompt-class/'
 repo_url: 'https://github.com/dmccreary/prompt-class'
 
 nav:
@@ -108,6 +108,8 @@ nav:
 edit_uri: 'blob/main/docs'
 theme:
   name: material
+  variant: classic
+  custom_dir: overrides
   favicon: img/favicon.ico
   logo: img/mascot/neutral.png
   icon:
@@ -131,7 +133,15 @@ plugins:
   - search
   - social
 hooks:
-  - hooks/social_image.py
+  - hooks/mkdocs_serve_warning.py
+exclude_docs: |
+  **/TODO.md
+  img/cover-image-prompt.md
+  img/mascot/image-prompts.md
+  labs/18-cover.md
+  labs/19-meta-skill-lecture.md
+  learning-graph/book-metrics.md
+  learning-graph/chapter-metrics.md
 markdown_extensions:
   - admonition
   - md_in_html

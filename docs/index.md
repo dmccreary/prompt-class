@@ -3,6 +3,8 @@ title: Agent Orchestration
 description: An interactive intelligent textbook on agent orchestration and prompt engineering with embedded simulations.
 image: img/cover.png
 og:image: img/cover.png
+social:
+   cards: false
 hide:
     toc
 ---

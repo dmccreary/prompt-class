@@ -7,6 +7,7 @@
 [![GitHub Pages](https://img.shields.io/badge/Hosted%20on-GitHub%20Pages-blue)](https://pages.github.com/)
 [![MkDocs](https://img.shields.io/badge/Built%20with-MkDocs-blue)](https://www.mkdocs.org/)
 [![Material for MkDocs](https://img.shields.io/badge/Material%20for-MkDocs-526CFE)](https://squidfunk.github.io/mkdocs-material/)
+[![Zensical](https://img.shields.io/badge/Also%20builds%20with-Zensical-1a1a2e)](https://zensical.org)
 
 > A comprehensive course on orchestrating teams of AI agents, from prompt engineering fundamentals through managing dozens of concurrent agents on desktop AI platforms, with hands-on labs.
 
@@ -74,12 +75,14 @@ This GitHub repository contains materials for a comprehensive prompt engineering
    ```bash
    conda create -n mkdocs python=3
    conda activate mkdocs
-   pip install mkdocs mkdocs-material
+   pip install mkdocs mkdocs-material   # the established builder
+   pip install zensical                 # the new one
    ```
 
 3. **Alternative: Using pip directly**
    ```bash
-   pip install mkdocs mkdocs-material
+   pip install mkdocs mkdocs-material   # the established builder
+   pip install zensical                 # the new one
    ```
 
 ### Quick Start
@@ -89,13 +92,13 @@ This GitHub repository contains materials for a comprehensive prompt engineering
 2. **Run locally for development**:
    ```bash
    mkdocs serve
+   # or: zensical serve
    ```
    Then open [http://localhost:8000](http://localhost:8000) in your browser.
 
-3. **Deploy to GitHub Pages**:
-   ```bash
-   mkdocs gh-deploy
-   ```
+3. **Deployment is automatic**: every push to `main` builds and deploys via
+   [`.github/workflows/docs.yml`](.github/workflows/docs.yml) (GitHub Actions
+   → GitHub Pages). There is no manual `mkdocs gh-deploy` step.
 
 ## Course Structure
 
@@ -145,6 +148,7 @@ This site is built using modern documentation tools:
 - **[Markdown](https://www.markdownguide.org/)**: For content creation
 - **[MkDocs](http://mkdocs.org)**: Static site generator
 - **[Material Theme](https://squidfunk.github.io/mkdocs-material/)**: Modern, responsive design
+- **[Zensical](https://zensical.org)**: The Rust-based successor to MkDocs, built by the Material for MkDocs team, which this project also builds with
 - **[GitHub Pages](https://pages.github.com/)**: Free hosting and deployment
 
 ### Build Commands
@@ -152,12 +156,14 @@ This site is built using modern documentation tools:
 ```bash
 # Serve locally with live reload
 mkdocs serve
+# or: zensical serve
 
 # Build static site
 mkdocs build
+# or: zensical build -s
 
-# Deploy to GitHub Pages
-mkdocs gh-deploy
+# Deployment: automatic via .github/workflows/docs.yml on push to main
+# (GitHub Actions -> GitHub Pages). No manual deploy step.
 ```
 
 ## Contributing
@@ -215,6 +221,7 @@ See the [LICENSE](license.md) file for full details.
 
 - **MkDocs Community** - For the excellent static site generator
 - **Material Theme** - For the beautiful, responsive design
+- **[Zensical](https://zensical.org)** - The Rust-based successor to MkDocs, built by the Material for MkDocs team, which this project also builds with
 - **GitHub** - For free hosting and collaboration tools
 - **Students and Contributors** - For continuous feedback and improvements
 - **Open Source Community** - For the tools and libraries that make this possible
